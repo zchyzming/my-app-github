@@ -24,3 +24,38 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* 蓝色闪烁动画效果 */
+@keyframes blueFlash {
+  0% {
+    background-color: #ffffff;
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
+  }
+  25% {
+    background-color: #dbeafe;
+    box-shadow: 0 0 20px 10px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    background-color: #3b82f6;
+    box-shadow: 0 0 30px 15px rgba(59, 130, 246, 0.5);
+  }
+  75% {
+    background-color: #dbeafe;
+    box-shadow: 0 0 20px 10px rgba(59, 130, 246, 0.3);
+  }
+  100% {
+    background-color: #ffffff;
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
+  }
+}
+
+.blue-flash {
+  animation: blueFlash 2s ease-in-out infinite;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.blue-flash:hover {
+  animation-play-state: paused;
+  transform: scale(1.02);
+}
